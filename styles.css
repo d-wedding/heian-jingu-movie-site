@@ -729,6 +729,16 @@ h4 {
 }
 
 
+.option-single-notice {
+  margin: 6px 0 0;
+  color: var(--accent-dark);
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+
 .icon-list,
 .check-list,
 .plan-items,
